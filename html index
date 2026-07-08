@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Madrid CF - Fan Page</title>
+    <style>
+        /* Variables de color para mantener el orden */
+        :root {
+            --blanco: #FFFFFF;
+            --azul: #001A4E;
+            --dorado: #FEBE10;
+            --gris-claro: #F4F4F6;
+        }
+
+        /* Estilos generales del cuerpo */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--gris-claro);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Tarjeta principal */
+        .card {
+            background-color: var(--blanco);
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            width: 350px;
+            text-align: center;
+            border-top: 8px solid var(--dorado);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Encabezado de la tarjeta */
+        .card-header {
+            background-color: var(--azul);
+            padding: 30px 20px;
+            color: var(--blanco);
+        }
+
+        .card-header h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .card-header p {
+            margin: 5px 0 0 0;
+            color: var(--dorado);
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Contenido de la tarjeta */
+        .card-body {
+            padding: 25px;
+        }
+
+        .info-title {
+            font-size: 18px;
+            color: var(--azul);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        /* Lista de logros */
+        .stats-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 25px 0;
+            text-align: left;
+        }
+
+        .stats-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #E0E0E0;
+            display: flex;
+            justify-content: space-between;
+            color: #333;
+        }
+
+        .stats-list li:last-child {
+            border-bottom: none;
+        }
+
+        .stat-name {
+            font-weight: 500;
+        }
+
+        .stat-value {
+            font-weight: bold;
+            color: var(--azul);
+        }
+
+        /* Botón de enlace */
+        .btn-oficial {
+            display: inline-block;
+            background-color: var(--azul);
+            color: var(--blanco);
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 12px;
+            transition: background-color 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .btn-oficial:hover {
+            background-color: var(--blanco);
+            color: var(--azul);
+            border-color: var(--azul);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="card-header">
+            <h1>Real Madrid</h1>
+            <p>¡Hala Madrid y nada más!</p>
+        </div>
+        
+        <div class="card-body">
+            <div class="info-title">Palmarés Destacado</div>
+            
+            <ul class="stats-list">
+                <li>
+                    <span class="stat-name">🏆 UEFA Champions League</span>
+                    <span class="stat-value">15</span>
+                </li>
+                <li>
+                    <span class="stat-name">⚽ La Liga</span>
+                    <span class="stat-value">36</span>
+                </li>
+                <li>
+                    <span class="stat-name">👑 Copas del Rey</span>
+                    <span class="stat-value">20</span>
+                </li>
+                <li>
+                    <span class="stat-name">🌍 Mundiales de Clubes</span>
+                    <span class="stat-value">5</span>
+                </li>
+            </ul>
+
+            <a href="https://www.realmadrid.com" target="_blank" class="btn-oficial">Sitio Web Oficial</a>
+        </div>
+    </div>
+
+</body>
+</html>
